@@ -1,0 +1,325 @@
+{
+  "version": 1,
+  "asOf": "2026-12-06",
+  "months": [
+    {
+      "id": "2026-11",
+      "raid": 46,
+      "partial": false,
+      "counts": [
+        149,
+        110,
+        64,
+        101
+      ],
+      "dates": [
+        "10/24～10/30",
+        "10/31～11/8",
+        "11/9～11/15",
+        "11/16～11/27"
+      ],
+      "sum": 424,
+      "saved": 340,
+      "n": 314,
+      "fresh": 309,
+      "previous": 5,
+      "known": 17,
+      "avg": 584.9,
+      "median": 703,
+      "min": 8,
+      "max": 861,
+      "distribution": [
+        [
+          "700～799",
+          7
+        ],
+        [
+          "その他のLV帯",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "2026-12",
+      "raid": 47,
+      "partial": true,
+      "counts": [
+        45,
+        null,
+        null,
+        null
+      ],
+      "dates": [
+        "11/27～12/4",
+        "未集計",
+        "未集計",
+        "未集計"
+      ],
+      "sum": 45,
+      "saved": 44,
+      "n": 42,
+      "fresh": 41,
+      "previous": 1,
+      "known": 7,
+      "avg": 597,
+      "median": 640,
+      "min": 191,
+      "max": 950,
+      "distribution": [
+        [
+          "100～199",
+          1
+        ],
+        [
+          "200～299",
+          1
+        ],
+        [
+          "500～599",
+          1
+        ],
+        [
+          "600～699",
+          1
+        ],
+        [
+          "700～799",
+          1
+        ],
+        [
+          "900～999",
+          2
+        ]
+      ],
+      "begin": 2,
+      "returning": 0,
+      "mercenaryN": 0,
+      "membership": [
+        [
+          "長期",
+          0
+        ],
+        [
+          "短期",
+          null
+        ],
+        [
+          "傭兵",
+          0
+        ],
+        [
+          "不明",
+          5
+        ]
+      ],
+      "conditionN": 1,
+      "raidDamageN": 0,
+      "powerN": 4,
+      "soloN": 0,
+      "battleN": 4,
+      "classified": 5,
+      "changePercent": null,
+      "classifiedV2": 0,
+      "disbandN": 0,
+      "timeConstraintN": 0,
+      "conditionDetails": {
+        "rank": [
+          [
+            "プラチナ",
+            1
+          ]
+        ],
+        "external_tools": [
+          [
+            "利用可能",
+            1
+          ]
+        ],
+        "discord": [
+          [
+            "不明",
+            1
+          ]
+        ],
+        "interaction": [
+          [
+            "不明",
+            1
+          ]
+        ]
+      },
+      "elementN": null,
+      "elementDetails": null,
+      "extraN": null,
+      "extraDetails": [
+        [
+          "ユーモア・ネタ募集",
+          0
+        ],
+        [
+          "推しキャラへの愛",
+          0
+        ],
+        [
+          "複数人での移籍",
+          0
+        ],
+        [
+          "お試し加入",
+          null
+        ],
+        [
+          "ユニオン運営経験者",
+          null
+        ],
+        [
+          "間接的な募集投稿",
+          null
+        ]
+      ]
+    }
+  ],
+  "ranges": {
+    "2026-11:2026-12": {
+      "id": "2026-11:2026-12",
+      "aggregationMode": "monthly_sum",
+      "partial": true,
+      "counts": [
+        194,
+        110,
+        64,
+        101
+      ],
+      "dates": [],
+      "sum": 469,
+      "saved": 384,
+      "n": 356,
+      "known": 24,
+      "avg": 588.4,
+      "avgApprox": true,
+      "median": null,
+      "min": 8,
+      "max": 950,
+      "distribution": [
+        [
+          "100～199",
+          1
+        ],
+        [
+          "200～299",
+          1
+        ],
+        [
+          "500～599",
+          1
+        ],
+        [
+          "600～699",
+          1
+        ],
+        [
+          "700～799",
+          8
+        ],
+        [
+          "900～999",
+          2
+        ],
+        [
+          "その他のLV帯",
+          10
+        ]
+      ],
+      "fresh": 350,
+      "previous": 6,
+      "classified": 5,
+      "classifiedV2": 0,
+      "begin": 2,
+      "returning": 0,
+      "disbandN": 0,
+      "timeConstraintN": 0,
+      "mercenaryN": 0,
+      "conditionN": 1,
+      "raidDamageN": 0,
+      "powerN": 4,
+      "soloN": 0,
+      "elementN": null,
+      "battleN": 4,
+      "extraN": null,
+      "membership": [
+        [
+          "長期",
+          0
+        ],
+        [
+          "短期",
+          null
+        ],
+        [
+          "傭兵",
+          0
+        ],
+        [
+          "不明",
+          5
+        ]
+      ],
+      "conditionDetails": {
+        "rank": [
+          [
+            "プラチナ",
+            1
+          ]
+        ],
+        "external_tools": [
+          [
+            "利用可能",
+            1
+          ]
+        ],
+        "discord": [
+          [
+            "不明",
+            1
+          ]
+        ],
+        "interaction": [
+          [
+            "不明",
+            1
+          ]
+        ]
+      },
+      "elementDetails": null,
+      "extraDetails": [
+        [
+          "ユーモア・ネタ募集",
+          0
+        ],
+        [
+          "推しキャラへの愛",
+          0
+        ],
+        [
+          "複数人での移籍",
+          0
+        ],
+        [
+          "お試し加入",
+          null
+        ],
+        [
+          "ユニオン運営経験者",
+          null
+        ],
+        [
+          "間接的な募集投稿",
+          null
+        ]
+      ],
+      "changePercent": null
+    }
+  },
+  "live": false,
+  "aggregationCutoff": "2026-12-03T15:00:00.000Z"
+}
