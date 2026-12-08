@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "months": [
     {
       "id": "2026-11",
@@ -45,24 +45,24 @@
       "partial": true,
       "counts": [
         45,
-        3,
+        17,
         null,
         null
       ],
       "dates": [
         "11/27～12/4",
-        "12/4～12/5",
+        "12/4～12/6",
         "未集計",
         "未集計"
       ],
-      "sum": 48,
-      "saved": 47,
-      "n": 44,
-      "fresh": 43,
+      "sum": 62,
+      "saved": 61,
+      "n": 57,
+      "fresh": 56,
       "previous": 1,
-      "known": 7,
-      "avg": 597,
-      "median": 640,
+      "known": 13,
+      "avg": 646.2,
+      "median": 719,
       "min": 191,
       "max": 950,
       "distribution": [
@@ -76,14 +76,18 @@
         ],
         [
           "500～599",
-          1
+          2
         ],
         [
           "600～699",
-          1
+          2
         ],
         [
           "700～799",
+          4
+        ],
+        [
+          "800～899",
           1
         ],
         [
@@ -91,7 +95,7 @@
           2
         ]
       ],
-      "begin": 2,
+      "begin": 4,
       "returning": 1,
       "mercenaryN": 0,
       "membership": [
@@ -109,30 +113,49 @@
         ],
         [
           "不明",
-          8
+          21
         ]
       ],
-      "conditionN": 1,
-      "raidDamageN": 0,
-      "powerN": 5,
+      "conditionN": 9,
+      "raidDamageN": 1,
+      "powerN": 13,
       "soloN": 0,
-      "battleN": 5,
-      "classified": 8,
+      "battleN": 14,
+      "classified": 21,
       "changePercent": null,
-      "classifiedV2": 3,
-      "disbandN": 1,
-      "timeConstraintN": 0,
+      "classifiedV2": 16,
+      "disbandN": 5,
+      "timeConstraintN": 1,
       "conditionDetails": {
         "top_rank": [],
         "rank": [
           [
             "プラチナ",
+            2
+          ]
+        ],
+        "raid_goal": [
+          [
+            "初日クリア",
+            2
+          ]
+        ],
+        "attack_management": [
+          [
+            "自由凸希望",
+            2
+          ],
+          [
+            "管理凸可",
             1
           ]
         ],
-        "raid_goal": [],
-        "attack_management": [],
-        "attack_time": [],
+        "attack_time": [
+          [
+            "自由時間希望",
+            1
+          ]
+        ],
         "attack_quota": [],
         "practice": [],
         "external_tools": [
@@ -143,6 +166,10 @@
         ],
         "discord": [
           [
+            "利用可能",
+            3
+          ],
+          [
             "不明",
             1
           ]
@@ -150,11 +177,20 @@
         "vc": [],
         "interaction": [
           [
+            "交流重視",
+            1
+          ],
+          [
             "不明",
             1
           ]
         ],
-        "play_style": [],
+        "play_style": [
+          [
+            "まったり",
+            5
+          ]
+        ],
         "activity_periods": [],
         "coop": []
       },
@@ -181,7 +217,7 @@
           0
         ]
       ],
-      "extraN": 1,
+      "extraN": 2,
       "extraDetails": [
         [
           "ユーモア・ネタ募集",
@@ -205,7 +241,7 @@
         ],
         [
           "間接的な募集投稿",
-          0
+          1
         ]
       ]
     }
@@ -217,16 +253,16 @@
       "partial": true,
       "counts": [
         194,
-        113,
+        127,
         64,
         101
       ],
       "dates": [],
-      "sum": 472,
-      "saved": 387,
-      "n": 358,
-      "known": 24,
-      "avg": 588.4,
+      "sum": 486,
+      "saved": 401,
+      "n": 371,
+      "known": 30,
+      "avg": 611.5,
       "avgApprox": true,
       "median": null,
       "min": 8,
@@ -242,15 +278,19 @@
         ],
         [
           "500～599",
-          1
+          2
         ],
         [
           "600～699",
-          1
+          2
         ],
         [
           "700～799",
-          8
+          11
+        ],
+        [
+          "800～899",
+          1
         ],
         [
           "900～999",
@@ -261,22 +301,22 @@
           10
         ]
       ],
-      "fresh": 352,
+      "fresh": 365,
       "previous": 6,
-      "classified": 8,
-      "classifiedV2": 3,
-      "begin": 2,
+      "classified": 21,
+      "classifiedV2": 16,
+      "begin": 4,
       "returning": 1,
-      "disbandN": 1,
-      "timeConstraintN": 0,
+      "disbandN": 5,
+      "timeConstraintN": 1,
       "mercenaryN": 0,
-      "conditionN": 1,
-      "raidDamageN": 0,
-      "powerN": 5,
+      "conditionN": 9,
+      "raidDamageN": 1,
+      "powerN": 13,
       "soloN": 0,
       "elementN": 0,
-      "battleN": 5,
-      "extraN": 1,
+      "battleN": 14,
+      "extraN": 2,
       "membership": [
         [
           "長期",
@@ -292,7 +332,7 @@
         ],
         [
           "不明",
-          8
+          21
         ]
       ],
       "conditionDetails": {
@@ -300,12 +340,31 @@
         "rank": [
           [
             "プラチナ",
+            2
+          ]
+        ],
+        "raid_goal": [
+          [
+            "初日クリア",
+            2
+          ]
+        ],
+        "attack_management": [
+          [
+            "自由凸希望",
+            2
+          ],
+          [
+            "管理凸可",
             1
           ]
         ],
-        "raid_goal": [],
-        "attack_management": [],
-        "attack_time": [],
+        "attack_time": [
+          [
+            "自由時間希望",
+            1
+          ]
+        ],
         "attack_quota": [],
         "practice": [],
         "external_tools": [
@@ -316,6 +375,10 @@
         ],
         "discord": [
           [
+            "利用可能",
+            3
+          ],
+          [
             "不明",
             1
           ]
@@ -323,11 +386,20 @@
         "vc": [],
         "interaction": [
           [
+            "交流重視",
+            1
+          ],
+          [
             "不明",
             1
           ]
         ],
-        "play_style": [],
+        "play_style": [
+          [
+            "まったり",
+            5
+          ]
+        ],
         "activity_periods": [],
         "coop": []
       },
@@ -376,12 +448,12 @@
         ],
         [
           "間接的な募集投稿",
-          0
+          1
         ]
       ],
       "changePercent": null
     }
   },
   "live": false,
-  "aggregationCutoff": "2026-12-05T15:00:00.000Z"
+  "aggregationCutoff": "2026-12-06T15:00:00.000Z"
 }
