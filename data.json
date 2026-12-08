@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-08",
   "months": [
     {
       "id": "2026-11",
@@ -45,20 +45,20 @@
       "partial": true,
       "counts": [
         45,
-        null,
+        3,
         null,
         null
       ],
       "dates": [
         "11/27～12/4",
-        "未集計",
+        "12/4～12/5",
         "未集計",
         "未集計"
       ],
-      "sum": 45,
-      "saved": 44,
-      "n": 42,
-      "fresh": 41,
+      "sum": 48,
+      "saved": 47,
+      "n": 44,
+      "fresh": 43,
       "previous": 1,
       "known": 7,
       "avg": 597,
@@ -92,7 +92,7 @@
         ]
       ],
       "begin": 2,
-      "returning": 0,
+      "returning": 1,
       "mercenaryN": 0,
       "membership": [
         [
@@ -101,7 +101,7 @@
         ],
         [
           "短期",
-          null
+          0
         ],
         [
           "傭兵",
@@ -109,26 +109,32 @@
         ],
         [
           "不明",
-          5
+          8
         ]
       ],
       "conditionN": 1,
       "raidDamageN": 0,
-      "powerN": 4,
+      "powerN": 5,
       "soloN": 0,
-      "battleN": 4,
-      "classified": 5,
+      "battleN": 5,
+      "classified": 8,
       "changePercent": null,
-      "classifiedV2": 0,
-      "disbandN": 0,
+      "classifiedV2": 3,
+      "disbandN": 1,
       "timeConstraintN": 0,
       "conditionDetails": {
+        "top_rank": [],
         "rank": [
           [
             "プラチナ",
             1
           ]
         ],
+        "raid_goal": [],
+        "attack_management": [],
+        "attack_time": [],
+        "attack_quota": [],
+        "practice": [],
         "external_tools": [
           [
             "利用可能",
@@ -141,16 +147,41 @@
             1
           ]
         ],
+        "vc": [],
         "interaction": [
           [
             "不明",
             1
           ]
-        ]
+        ],
+        "play_style": [],
+        "activity_periods": [],
+        "coop": []
       },
-      "elementN": null,
-      "elementDetails": null,
-      "extraN": null,
+      "elementN": 0,
+      "elementDetails": [
+        [
+          "灼熱",
+          0
+        ],
+        [
+          "水冷",
+          0
+        ],
+        [
+          "鉄甲",
+          0
+        ],
+        [
+          "電撃",
+          0
+        ],
+        [
+          "風圧",
+          0
+        ]
+      ],
+      "extraN": 1,
       "extraDetails": [
         [
           "ユーモア・ネタ募集",
@@ -162,19 +193,19 @@
         ],
         [
           "複数人での移籍",
-          0
+          1
         ],
         [
           "お試し加入",
-          null
+          0
         ],
         [
           "ユニオン運営経験者",
-          null
+          0
         ],
         [
           "間接的な募集投稿",
-          null
+          0
         ]
       ]
     }
@@ -186,14 +217,14 @@
       "partial": true,
       "counts": [
         194,
-        110,
+        113,
         64,
         101
       ],
       "dates": [],
-      "sum": 469,
-      "saved": 384,
-      "n": 356,
+      "sum": 472,
+      "saved": 387,
+      "n": 358,
       "known": 24,
       "avg": 588.4,
       "avgApprox": true,
@@ -230,22 +261,22 @@
           10
         ]
       ],
-      "fresh": 350,
+      "fresh": 352,
       "previous": 6,
-      "classified": 5,
-      "classifiedV2": 0,
+      "classified": 8,
+      "classifiedV2": 3,
       "begin": 2,
-      "returning": 0,
-      "disbandN": 0,
+      "returning": 1,
+      "disbandN": 1,
       "timeConstraintN": 0,
       "mercenaryN": 0,
       "conditionN": 1,
       "raidDamageN": 0,
-      "powerN": 4,
+      "powerN": 5,
       "soloN": 0,
-      "elementN": null,
-      "battleN": 4,
-      "extraN": null,
+      "elementN": 0,
+      "battleN": 5,
+      "extraN": 1,
       "membership": [
         [
           "長期",
@@ -253,7 +284,7 @@
         ],
         [
           "短期",
-          null
+          0
         ],
         [
           "傭兵",
@@ -261,16 +292,22 @@
         ],
         [
           "不明",
-          5
+          8
         ]
       ],
       "conditionDetails": {
+        "top_rank": [],
         "rank": [
           [
             "プラチナ",
             1
           ]
         ],
+        "raid_goal": [],
+        "attack_management": [],
+        "attack_time": [],
+        "attack_quota": [],
+        "practice": [],
         "external_tools": [
           [
             "利用可能",
@@ -283,14 +320,39 @@
             1
           ]
         ],
+        "vc": [],
         "interaction": [
           [
             "不明",
             1
           ]
-        ]
+        ],
+        "play_style": [],
+        "activity_periods": [],
+        "coop": []
       },
-      "elementDetails": null,
+      "elementDetails": [
+        [
+          "灼熱",
+          0
+        ],
+        [
+          "水冷",
+          0
+        ],
+        [
+          "鉄甲",
+          0
+        ],
+        [
+          "電撃",
+          0
+        ],
+        [
+          "風圧",
+          0
+        ]
+      ],
       "extraDetails": [
         [
           "ユーモア・ネタ募集",
@@ -302,24 +364,24 @@
         ],
         [
           "複数人での移籍",
-          0
+          1
         ],
         [
           "お試し加入",
-          null
+          0
         ],
         [
           "ユニオン運営経験者",
-          null
+          0
         ],
         [
           "間接的な募集投稿",
-          null
+          0
         ]
       ],
       "changePercent": null
     }
   },
   "live": false,
-  "aggregationCutoff": "2026-12-03T15:00:00.000Z"
+  "aggregationCutoff": "2026-12-05T15:00:00.000Z"
 }
