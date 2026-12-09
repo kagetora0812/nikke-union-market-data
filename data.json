@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "months": [
     {
       "id": "2026-11",
@@ -45,24 +45,24 @@
       "partial": true,
       "counts": [
         45,
-        17,
+        27,
         null,
         null
       ],
       "dates": [
         "11/27～12/4",
-        "12/4～12/6",
+        "12/4～12/7",
         "未集計",
         "未集計"
       ],
-      "sum": 62,
-      "saved": 61,
-      "n": 57,
-      "fresh": 56,
-      "previous": 1,
-      "known": 13,
-      "avg": 646.2,
-      "median": 719,
+      "sum": 72,
+      "saved": 71,
+      "n": 67,
+      "fresh": 65,
+      "previous": 2,
+      "known": 14,
+      "avg": 652.5,
+      "median": 722.5,
       "min": 191,
       "max": 950,
       "distribution": [
@@ -84,7 +84,7 @@
         ],
         [
           "700～799",
-          4
+          5
         ],
         [
           "800～899",
@@ -113,19 +113,19 @@
         ],
         [
           "不明",
-          21
+          31
         ]
       ],
-      "conditionN": 9,
-      "raidDamageN": 1,
-      "powerN": 13,
+      "conditionN": 13,
+      "raidDamageN": 2,
+      "powerN": 21,
       "soloN": 0,
-      "battleN": 14,
-      "classified": 21,
+      "battleN": 23,
+      "classified": 31,
       "changePercent": null,
-      "classifiedV2": 16,
-      "disbandN": 5,
-      "timeConstraintN": 1,
+      "classifiedV2": 26,
+      "disbandN": 7,
+      "timeConstraintN": 2,
       "conditionDetails": {
         "top_rank": [],
         "rank": [
@@ -136,6 +136,10 @@
         ],
         "raid_goal": [
           [
+            "上位志向",
+            1
+          ],
+          [
             "初日クリア",
             2
           ]
@@ -143,7 +147,7 @@
         "attack_management": [
           [
             "自由凸希望",
-            2
+            3
           ],
           [
             "管理凸可",
@@ -167,18 +171,23 @@
         "discord": [
           [
             "利用可能",
-            3
+            5
           ],
           [
             "不明",
             1
           ]
         ],
-        "vc": [],
+        "vc": [
+          [
+            "利用不可",
+            1
+          ]
+        ],
         "interaction": [
           [
             "交流重視",
-            1
+            4
           ],
           [
             "不明",
@@ -194,11 +203,11 @@
         "activity_periods": [],
         "coop": []
       },
-      "elementN": 0,
+      "elementN": 1,
       "elementDetails": [
         [
           "灼熱",
-          0
+          1
         ],
         [
           "水冷",
@@ -206,22 +215,22 @@
         ],
         [
           "鉄甲",
-          0
+          1
         ],
         [
           "電撃",
-          0
+          1
         ],
         [
           "風圧",
-          0
+          1
         ]
       ],
-      "extraN": 2,
+      "extraN": 4,
       "extraDetails": [
         [
           "ユーモア・ネタ募集",
-          0
+          1
         ],
         [
           "推しキャラへの愛",
@@ -241,7 +250,7 @@
         ],
         [
           "間接的な募集投稿",
-          1
+          2
         ]
       ]
     }
@@ -253,16 +262,16 @@
       "partial": true,
       "counts": [
         194,
-        127,
+        137,
         64,
         101
       ],
       "dates": [],
-      "sum": 486,
-      "saved": 401,
-      "n": 371,
-      "known": 30,
-      "avg": 611.5,
+      "sum": 496,
+      "saved": 411,
+      "n": 381,
+      "known": 31,
+      "avg": 615.4,
       "avgApprox": true,
       "median": null,
       "min": 8,
@@ -286,7 +295,7 @@
         ],
         [
           "700～799",
-          11
+          12
         ],
         [
           "800～899",
@@ -301,22 +310,22 @@
           10
         ]
       ],
-      "fresh": 365,
-      "previous": 6,
-      "classified": 21,
-      "classifiedV2": 16,
+      "fresh": 374,
+      "previous": 7,
+      "classified": 31,
+      "classifiedV2": 26,
       "begin": 4,
       "returning": 1,
-      "disbandN": 5,
-      "timeConstraintN": 1,
+      "disbandN": 7,
+      "timeConstraintN": 2,
       "mercenaryN": 0,
-      "conditionN": 9,
-      "raidDamageN": 1,
-      "powerN": 13,
+      "conditionN": 13,
+      "raidDamageN": 2,
+      "powerN": 21,
       "soloN": 0,
-      "elementN": 0,
-      "battleN": 14,
-      "extraN": 2,
+      "elementN": 1,
+      "battleN": 23,
+      "extraN": 4,
       "membership": [
         [
           "長期",
@@ -332,7 +341,7 @@
         ],
         [
           "不明",
-          21
+          31
         ]
       ],
       "conditionDetails": {
@@ -345,6 +354,10 @@
         ],
         "raid_goal": [
           [
+            "上位志向",
+            1
+          ],
+          [
             "初日クリア",
             2
           ]
@@ -352,7 +365,7 @@
         "attack_management": [
           [
             "自由凸希望",
-            2
+            3
           ],
           [
             "管理凸可",
@@ -376,18 +389,23 @@
         "discord": [
           [
             "利用可能",
-            3
+            5
           ],
           [
             "不明",
             1
           ]
         ],
-        "vc": [],
+        "vc": [
+          [
+            "利用不可",
+            1
+          ]
+        ],
         "interaction": [
           [
             "交流重視",
-            1
+            4
           ],
           [
             "不明",
@@ -406,7 +424,7 @@
       "elementDetails": [
         [
           "灼熱",
-          0
+          1
         ],
         [
           "水冷",
@@ -414,21 +432,21 @@
         ],
         [
           "鉄甲",
-          0
+          1
         ],
         [
           "電撃",
-          0
+          1
         ],
         [
           "風圧",
-          0
+          1
         ]
       ],
       "extraDetails": [
         [
           "ユーモア・ネタ募集",
-          0
+          1
         ],
         [
           "推しキャラへの愛",
@@ -448,12 +466,12 @@
         ],
         [
           "間接的な募集投稿",
-          1
+          2
         ]
       ],
       "changePercent": null
     }
   },
   "live": false,
-  "aggregationCutoff": "2026-12-06T15:00:00.000Z"
+  "aggregationCutoff": "2026-12-07T15:00:00.000Z"
 }
