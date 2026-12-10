@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "months": [
     {
       "id": "2026-11",
@@ -45,24 +45,24 @@
       "partial": true,
       "counts": [
         45,
-        27,
+        36,
         null,
         null
       ],
       "dates": [
         "11/27～12/4",
-        "12/4～12/7",
+        "12/4～12/8",
         "未集計",
         "未集計"
       ],
-      "sum": 72,
-      "saved": 71,
-      "n": 67,
-      "fresh": 65,
+      "sum": 81,
+      "saved": 80,
+      "n": 76,
+      "fresh": 74,
       "previous": 2,
-      "known": 14,
-      "avg": 652.5,
-      "median": 722.5,
+      "known": 15,
+      "avg": 637.7,
+      "median": 719,
       "min": 191,
       "max": 950,
       "distribution": [
@@ -72,6 +72,10 @@
         ],
         [
           "200～299",
+          1
+        ],
+        [
+          "400～499",
           1
         ],
         [
@@ -95,7 +99,7 @@
           2
         ]
       ],
-      "begin": 4,
+      "begin": 5,
       "returning": 1,
       "mercenaryN": 0,
       "membership": [
@@ -113,18 +117,18 @@
         ],
         [
           "不明",
-          31
+          40
         ]
       ],
-      "conditionN": 13,
-      "raidDamageN": 2,
-      "powerN": 21,
+      "conditionN": 17,
+      "raidDamageN": 3,
+      "powerN": 26,
       "soloN": 0,
-      "battleN": 23,
-      "classified": 31,
+      "battleN": 29,
+      "classified": 40,
       "changePercent": null,
-      "classifiedV2": 26,
-      "disbandN": 7,
+      "classifiedV2": 35,
+      "disbandN": 9,
       "timeConstraintN": 2,
       "conditionDetails": {
         "top_rank": [],
@@ -147,11 +151,11 @@
         "attack_management": [
           [
             "自由凸希望",
-            3
+            4
           ],
           [
             "管理凸可",
-            1
+            2
           ]
         ],
         "attack_time": [
@@ -160,7 +164,12 @@
             1
           ]
         ],
-        "attack_quota": [],
+        "attack_quota": [
+          [
+            "対応可能",
+            3
+          ]
+        ],
         "practice": [],
         "external_tools": [
           [
@@ -171,7 +180,7 @@
         "discord": [
           [
             "利用可能",
-            5
+            7
           ],
           [
             "不明",
@@ -179,6 +188,10 @@
           ]
         ],
         "vc": [
+          [
+            "聞き専",
+            1
+          ],
           [
             "利用不可",
             1
@@ -197,7 +210,7 @@
         "play_style": [
           [
             "まったり",
-            5
+            7
           ]
         ],
         "activity_periods": [],
@@ -226,7 +239,7 @@
           1
         ]
       ],
-      "extraN": 4,
+      "extraN": 6,
       "extraDetails": [
         [
           "ユーモア・ネタ募集",
@@ -234,7 +247,7 @@
         ],
         [
           "推しキャラへの愛",
-          0
+          1
         ],
         [
           "複数人での移籍",
@@ -250,7 +263,7 @@
         ],
         [
           "間接的な募集投稿",
-          2
+          3
         ]
       ]
     }
@@ -262,16 +275,16 @@
       "partial": true,
       "counts": [
         194,
-        137,
+        146,
         64,
         101
       ],
       "dates": [],
-      "sum": 496,
-      "saved": 411,
-      "n": 381,
-      "known": 31,
-      "avg": 615.4,
+      "sum": 505,
+      "saved": 420,
+      "n": 390,
+      "known": 32,
+      "avg": 609.7,
       "avgApprox": true,
       "median": null,
       "min": 8,
@@ -283,6 +296,10 @@
         ],
         [
           "200～299",
+          1
+        ],
+        [
+          "400～499",
           1
         ],
         [
@@ -310,22 +327,22 @@
           10
         ]
       ],
-      "fresh": 374,
+      "fresh": 383,
       "previous": 7,
-      "classified": 31,
-      "classifiedV2": 26,
-      "begin": 4,
+      "classified": 40,
+      "classifiedV2": 35,
+      "begin": 5,
       "returning": 1,
-      "disbandN": 7,
+      "disbandN": 9,
       "timeConstraintN": 2,
       "mercenaryN": 0,
-      "conditionN": 13,
-      "raidDamageN": 2,
-      "powerN": 21,
+      "conditionN": 17,
+      "raidDamageN": 3,
+      "powerN": 26,
       "soloN": 0,
       "elementN": 1,
-      "battleN": 23,
-      "extraN": 4,
+      "battleN": 29,
+      "extraN": 6,
       "membership": [
         [
           "長期",
@@ -341,7 +358,7 @@
         ],
         [
           "不明",
-          31
+          40
         ]
       ],
       "conditionDetails": {
@@ -365,11 +382,11 @@
         "attack_management": [
           [
             "自由凸希望",
-            3
+            4
           ],
           [
             "管理凸可",
-            1
+            2
           ]
         ],
         "attack_time": [
@@ -378,7 +395,12 @@
             1
           ]
         ],
-        "attack_quota": [],
+        "attack_quota": [
+          [
+            "対応可能",
+            3
+          ]
+        ],
         "practice": [],
         "external_tools": [
           [
@@ -389,7 +411,7 @@
         "discord": [
           [
             "利用可能",
-            5
+            7
           ],
           [
             "不明",
@@ -397,6 +419,10 @@
           ]
         ],
         "vc": [
+          [
+            "聞き専",
+            1
+          ],
           [
             "利用不可",
             1
@@ -415,7 +441,7 @@
         "play_style": [
           [
             "まったり",
-            5
+            7
           ]
         ],
         "activity_periods": [],
@@ -450,7 +476,7 @@
         ],
         [
           "推しキャラへの愛",
-          0
+          1
         ],
         [
           "複数人での移籍",
@@ -466,12 +492,12 @@
         ],
         [
           "間接的な募集投稿",
-          2
+          3
         ]
       ],
       "changePercent": null
     }
   },
   "live": false,
-  "aggregationCutoff": "2026-12-07T15:00:00.000Z"
+  "aggregationCutoff": "2026-12-08T15:00:00.000Z"
 }
