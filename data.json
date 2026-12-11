@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "months": [
     {
       "id": "2026-11",
@@ -45,24 +45,24 @@
       "partial": true,
       "counts": [
         45,
-        36,
+        41,
         null,
         null
       ],
       "dates": [
         "11/27～12/4",
-        "12/4～12/8",
+        "12/4～12/9",
         "未集計",
         "未集計"
       ],
-      "sum": 81,
-      "saved": 80,
-      "n": 76,
-      "fresh": 74,
+      "sum": 86,
+      "saved": 85,
+      "n": 81,
+      "fresh": 79,
       "previous": 2,
-      "known": 15,
-      "avg": 637.7,
-      "median": 719,
+      "known": 16,
+      "avg": 630.7,
+      "median": 686.5,
       "min": 191,
       "max": 950,
       "distribution": [
@@ -80,7 +80,7 @@
         ],
         [
           "500～599",
-          2
+          3
         ],
         [
           "600～699",
@@ -100,7 +100,7 @@
         ]
       ],
       "begin": 5,
-      "returning": 1,
+      "returning": 2,
       "mercenaryN": 0,
       "membership": [
         [
@@ -117,19 +117,19 @@
         ],
         [
           "不明",
-          40
+          45
         ]
       ],
-      "conditionN": 17,
+      "conditionN": 21,
       "raidDamageN": 3,
-      "powerN": 26,
-      "soloN": 0,
-      "battleN": 29,
-      "classified": 40,
+      "powerN": 29,
+      "soloN": 2,
+      "battleN": 33,
+      "classified": 45,
       "changePercent": null,
-      "classifiedV2": 35,
+      "classifiedV2": 40,
       "disbandN": 9,
-      "timeConstraintN": 2,
+      "timeConstraintN": 3,
       "conditionDetails": {
         "top_rank": [],
         "rank": [
@@ -141,21 +141,21 @@
         "raid_goal": [
           [
             "上位志向",
-            1
+            2
           ],
           [
             "初日クリア",
-            2
+            4
           ]
         ],
         "attack_management": [
           [
             "自由凸希望",
-            4
+            5
           ],
           [
             "管理凸可",
-            2
+            3
           ]
         ],
         "attack_time": [
@@ -167,7 +167,7 @@
         "attack_quota": [
           [
             "対応可能",
-            3
+            4
           ]
         ],
         "practice": [],
@@ -180,7 +180,7 @@
         "discord": [
           [
             "利用可能",
-            7
+            10
           ],
           [
             "不明",
@@ -194,7 +194,7 @@
           ],
           [
             "利用不可",
-            1
+            2
           ]
         ],
         "interaction": [
@@ -208,6 +208,10 @@
           ]
         ],
         "play_style": [
+          [
+            "ガチ",
+            1
+          ],
           [
             "まったり",
             7
@@ -275,16 +279,16 @@
       "partial": true,
       "counts": [
         194,
-        146,
+        151,
         64,
         101
       ],
       "dates": [],
-      "sum": 505,
-      "saved": 420,
-      "n": 390,
-      "known": 32,
-      "avg": 609.7,
+      "sum": 510,
+      "saved": 425,
+      "n": 395,
+      "known": 33,
+      "avg": 607.1,
       "avgApprox": true,
       "median": null,
       "min": 8,
@@ -304,7 +308,7 @@
         ],
         [
           "500～599",
-          2
+          3
         ],
         [
           "600～699",
@@ -327,21 +331,21 @@
           10
         ]
       ],
-      "fresh": 383,
+      "fresh": 388,
       "previous": 7,
-      "classified": 40,
-      "classifiedV2": 35,
+      "classified": 45,
+      "classifiedV2": 40,
       "begin": 5,
-      "returning": 1,
+      "returning": 2,
       "disbandN": 9,
-      "timeConstraintN": 2,
+      "timeConstraintN": 3,
       "mercenaryN": 0,
-      "conditionN": 17,
+      "conditionN": 21,
       "raidDamageN": 3,
-      "powerN": 26,
-      "soloN": 0,
+      "powerN": 29,
+      "soloN": 2,
       "elementN": 1,
-      "battleN": 29,
+      "battleN": 33,
       "extraN": 6,
       "membership": [
         [
@@ -358,7 +362,7 @@
         ],
         [
           "不明",
-          40
+          45
         ]
       ],
       "conditionDetails": {
@@ -372,21 +376,21 @@
         "raid_goal": [
           [
             "上位志向",
-            1
+            2
           ],
           [
             "初日クリア",
-            2
+            4
           ]
         ],
         "attack_management": [
           [
             "自由凸希望",
-            4
+            5
           ],
           [
             "管理凸可",
-            2
+            3
           ]
         ],
         "attack_time": [
@@ -398,7 +402,7 @@
         "attack_quota": [
           [
             "対応可能",
-            3
+            4
           ]
         ],
         "practice": [],
@@ -411,7 +415,7 @@
         "discord": [
           [
             "利用可能",
-            7
+            10
           ],
           [
             "不明",
@@ -425,7 +429,7 @@
           ],
           [
             "利用不可",
-            1
+            2
           ]
         ],
         "interaction": [
@@ -439,6 +443,10 @@
           ]
         ],
         "play_style": [
+          [
+            "ガチ",
+            1
+          ],
           [
             "まったり",
             7
@@ -499,5 +507,5 @@
     }
   },
   "live": false,
-  "aggregationCutoff": "2026-12-08T15:00:00.000Z"
+  "aggregationCutoff": "2026-12-09T15:00:00.000Z"
 }
