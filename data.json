@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "months": [
     {
       "id": "2026-11",
@@ -87,24 +87,24 @@
       "partial": true,
       "counts": [
         45,
-        41,
+        44,
         null,
         null
       ],
       "dates": [
         "11/27～12/4",
-        "12/4～12/9",
+        "12/4～12/10",
         "未集計",
         "未集計"
       ],
-      "sum": 86,
-      "saved": 85,
-      "n": 81,
-      "fresh": 79,
+      "sum": 89,
+      "saved": 88,
+      "n": 84,
+      "fresh": 82,
       "previous": 2,
-      "known": 16,
-      "avg": 630.7,
-      "median": 686.5,
+      "known": 17,
+      "avg": 624.8,
+      "median": 654,
       "min": 191,
       "max": 950,
       "distribution": [
@@ -122,7 +122,7 @@
         ],
         [
           "500～599",
-          3
+          4
         ],
         [
           "600～699",
@@ -159,19 +159,19 @@
         ],
         [
           "不明",
-          45
+          48
         ]
       ],
-      "conditionN": 21,
+      "conditionN": 23,
       "raidDamageN": 3,
-      "powerN": 29,
+      "powerN": 31,
       "soloN": 2,
-      "battleN": 33,
-      "classified": 45,
+      "battleN": 35,
+      "classified": 48,
       "changePercent": null,
-      "classifiedV2": 40,
+      "classifiedV2": 43,
       "disbandN": 9,
-      "timeConstraintN": 3,
+      "timeConstraintN": 4,
       "conditionDetails": {
         "top_rank": [],
         "rank": [
@@ -187,7 +187,7 @@
           ],
           [
             "初日クリア",
-            4
+            5
           ]
         ],
         "attack_management": [
@@ -209,7 +209,7 @@
         "attack_quota": [
           [
             "対応可能",
-            4
+            5
           ]
         ],
         "practice": [],
@@ -222,7 +222,7 @@
         "discord": [
           [
             "利用可能",
-            10
+            12
           ],
           [
             "不明",
@@ -232,7 +232,7 @@
         "vc": [
           [
             "聞き専",
-            1
+            2
           ],
           [
             "利用不可",
@@ -242,7 +242,7 @@
         "interaction": [
           [
             "交流重視",
-            4
+            5
           ],
           [
             "不明",
@@ -256,10 +256,15 @@
           ],
           [
             "まったり",
-            7
+            8
           ]
         ],
-        "activity_periods": [],
+        "activity_periods": [
+          [
+            "深夜",
+            1
+          ]
+        ],
         "coop": []
       },
       "elementN": 1,
@@ -321,8 +326,8 @@
         "weekdays": [
           19,
           13,
-          10,
-          5,
+          11,
+          7,
           9,
           7,
           22
@@ -339,8 +344,8 @@
           3,
           2,
           1,
-          4,
           5,
+          6,
           2,
           3,
           3,
@@ -351,7 +356,7 @@
           7,
           3,
           9,
-          4
+          5
         ]
       }
     }
@@ -363,13 +368,13 @@
       "partial": true,
       "counts": [
         194,
-        151,
+        154,
         64,
         101
       ],
       "dates": [],
-      "sum": 510,
-      "saved": 425,
+      "sum": 513,
+      "saved": 428,
       "peak": {
         "date": "2026-11-24",
         "count": 28,
@@ -379,8 +384,8 @@
         "weekdays": [
           88,
           66,
-          50,
-          50,
+          51,
+          52,
           42,
           52,
           77
@@ -397,8 +402,8 @@
           10,
           12,
           20,
-          15,
-          19,
+          16,
+          20,
           16,
           15,
           18,
@@ -409,12 +414,12 @@
           37,
           28,
           46,
-          22
+          23
         ]
       },
-      "n": 395,
-      "known": 33,
-      "avg": 607.1,
+      "n": 398,
+      "known": 34,
+      "avg": 604.8,
       "avgApprox": true,
       "median": null,
       "min": 8,
@@ -434,7 +439,7 @@
         ],
         [
           "500～599",
-          3
+          4
         ],
         [
           "600～699",
@@ -457,21 +462,21 @@
           10
         ]
       ],
-      "fresh": 388,
+      "fresh": 391,
       "previous": 7,
-      "classified": 45,
-      "classifiedV2": 40,
+      "classified": 48,
+      "classifiedV2": 43,
       "begin": 5,
       "returning": 2,
       "disbandN": 9,
-      "timeConstraintN": 3,
+      "timeConstraintN": 4,
       "mercenaryN": 0,
-      "conditionN": 21,
+      "conditionN": 23,
       "raidDamageN": 3,
-      "powerN": 29,
+      "powerN": 31,
       "soloN": 2,
       "elementN": 1,
-      "battleN": 33,
+      "battleN": 35,
       "extraN": 6,
       "membership": [
         [
@@ -488,7 +493,7 @@
         ],
         [
           "不明",
-          45
+          48
         ]
       ],
       "conditionDetails": {
@@ -506,7 +511,7 @@
           ],
           [
             "初日クリア",
-            4
+            5
           ]
         ],
         "attack_management": [
@@ -528,7 +533,7 @@
         "attack_quota": [
           [
             "対応可能",
-            4
+            5
           ]
         ],
         "practice": [],
@@ -541,7 +546,7 @@
         "discord": [
           [
             "利用可能",
-            10
+            12
           ],
           [
             "不明",
@@ -551,7 +556,7 @@
         "vc": [
           [
             "聞き専",
-            1
+            2
           ],
           [
             "利用不可",
@@ -561,7 +566,7 @@
         "interaction": [
           [
             "交流重視",
-            4
+            5
           ],
           [
             "不明",
@@ -575,10 +580,15 @@
           ],
           [
             "まったり",
-            7
+            8
           ]
         ],
-        "activity_periods": [],
+        "activity_periods": [
+          [
+            "深夜",
+            1
+          ]
+        ],
         "coop": []
       },
       "elementDetails": [
@@ -633,5 +643,5 @@
     }
   },
   "live": false,
-  "aggregationCutoff": "2026-12-09T15:00:00.000Z"
+  "aggregationCutoff": "2026-12-10T15:00:00.000Z"
 }
