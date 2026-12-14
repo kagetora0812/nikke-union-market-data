@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "months": [
     {
       "id": "2026-11",
@@ -87,24 +87,24 @@
       "partial": true,
       "counts": [
         45,
-        45,
+        48,
         null,
         null
       ],
       "dates": [
         "11/27～12/4",
-        "12/4～12/11",
+        "12/4～12/12",
         "未集計",
         "未集計"
       ],
-      "sum": 90,
-      "saved": 89,
-      "n": 85,
-      "fresh": 83,
+      "sum": 93,
+      "saved": 92,
+      "n": 87,
+      "fresh": 85,
       "previous": 2,
-      "known": 18,
-      "avg": 633.2,
-      "median": 686.5,
+      "known": 21,
+      "avg": 608.6,
+      "median": 654,
       "min": 191,
       "max": 950,
       "distribution": [
@@ -114,11 +114,11 @@
         ],
         [
           "200～299",
-          1
+          2
         ],
         [
           "400～499",
-          1
+          2
         ],
         [
           "500～599",
@@ -130,7 +130,7 @@
         ],
         [
           "700～799",
-          6
+          7
         ],
         [
           "800～899",
@@ -141,13 +141,13 @@
           2
         ]
       ],
-      "begin": 5,
+      "begin": 6,
       "returning": 2,
       "mercenaryN": 0,
       "membership": [
         [
           "長期",
-          0
+          1
         ],
         [
           "短期",
@@ -159,17 +159,17 @@
         ],
         [
           "不明",
-          49
+          51
         ]
       ],
-      "conditionN": 24,
-      "raidDamageN": 3,
-      "powerN": 32,
-      "soloN": 2,
-      "battleN": 36,
-      "classified": 49,
+      "conditionN": 26,
+      "raidDamageN": 4,
+      "powerN": 34,
+      "soloN": 3,
+      "battleN": 39,
+      "classified": 52,
       "changePercent": null,
-      "classifiedV2": 44,
+      "classifiedV2": 47,
       "disbandN": 9,
       "timeConstraintN": 4,
       "conditionDetails": {
@@ -193,7 +193,7 @@
         "attack_management": [
           [
             "自由凸希望",
-            5
+            6
           ],
           [
             "管理凸可",
@@ -209,7 +209,7 @@
         "attack_quota": [
           [
             "対応可能",
-            5
+            7
           ]
         ],
         "practice": [],
@@ -222,7 +222,7 @@
         "discord": [
           [
             "利用可能",
-            12
+            13
           ],
           [
             "不明",
@@ -237,6 +237,10 @@
           [
             "利用不可",
             2
+          ],
+          [
+            "不明",
+            1
           ]
         ],
         "interaction": [
@@ -256,7 +260,7 @@
           ],
           [
             "まったり",
-            9
+            11
           ]
         ],
         "activity_periods": [
@@ -267,9 +271,18 @@
           [
             "深夜",
             1
+          ],
+          [
+            "不定期",
+            1
           ]
         ],
-        "coop": []
+        "coop": [
+          [
+            "10％以内",
+            1
+          ]
+        ]
       },
       "elementN": 1,
       "elementDetails": [
@@ -333,7 +346,7 @@
           11,
           8,
           9,
-          7,
+          10,
           22
         ],
         "hours": [
@@ -349,15 +362,15 @@
           2,
           1,
           5,
-          6,
+          7,
           2,
           3,
           3,
           2,
           8,
           4,
-          7,
-          7,
+          8,
+          8,
           3,
           10,
           5
@@ -372,13 +385,13 @@
       "partial": true,
       "counts": [
         194,
-        155,
+        158,
         64,
         101
       ],
       "dates": [],
-      "sum": 514,
-      "saved": 429,
+      "sum": 517,
+      "saved": 432,
       "peak": {
         "date": "2026-11-24",
         "count": 28,
@@ -391,7 +404,7 @@
           51,
           53,
           42,
-          52,
+          55,
           77
         ],
         "hours": [
@@ -407,23 +420,23 @@
           12,
           20,
           16,
-          20,
+          21,
           16,
           15,
           18,
           20,
           22,
           21,
-          37,
-          37,
+          38,
+          38,
           28,
           47,
           23
         ]
       },
-      "n": 399,
-      "known": 35,
-      "avg": 609.7,
+      "n": 401,
+      "known": 38,
+      "avg": 598,
       "avgApprox": true,
       "median": null,
       "min": 8,
@@ -435,11 +448,11 @@
         ],
         [
           "200～299",
-          1
+          2
         ],
         [
           "400～499",
-          1
+          2
         ],
         [
           "500～599",
@@ -451,7 +464,7 @@
         ],
         [
           "700～799",
-          13
+          14
         ],
         [
           "800～899",
@@ -466,26 +479,26 @@
           10
         ]
       ],
-      "fresh": 392,
+      "fresh": 394,
       "previous": 7,
-      "classified": 49,
-      "classifiedV2": 44,
-      "begin": 5,
+      "classified": 52,
+      "classifiedV2": 47,
+      "begin": 6,
       "returning": 2,
       "disbandN": 9,
       "timeConstraintN": 4,
       "mercenaryN": 0,
-      "conditionN": 24,
-      "raidDamageN": 3,
-      "powerN": 32,
-      "soloN": 2,
+      "conditionN": 26,
+      "raidDamageN": 4,
+      "powerN": 34,
+      "soloN": 3,
       "elementN": 1,
-      "battleN": 36,
+      "battleN": 39,
       "extraN": 6,
       "membership": [
         [
           "長期",
-          0
+          1
         ],
         [
           "短期",
@@ -497,7 +510,7 @@
         ],
         [
           "不明",
-          49
+          51
         ]
       ],
       "conditionDetails": {
@@ -521,7 +534,7 @@
         "attack_management": [
           [
             "自由凸希望",
-            5
+            6
           ],
           [
             "管理凸可",
@@ -537,7 +550,7 @@
         "attack_quota": [
           [
             "対応可能",
-            5
+            7
           ]
         ],
         "practice": [],
@@ -550,7 +563,7 @@
         "discord": [
           [
             "利用可能",
-            12
+            13
           ],
           [
             "不明",
@@ -565,6 +578,10 @@
           [
             "利用不可",
             2
+          ],
+          [
+            "不明",
+            1
           ]
         ],
         "interaction": [
@@ -584,7 +601,7 @@
           ],
           [
             "まったり",
-            9
+            11
           ]
         ],
         "activity_periods": [
@@ -595,9 +612,18 @@
           [
             "深夜",
             1
+          ],
+          [
+            "不定期",
+            1
           ]
         ],
-        "coop": []
+        "coop": [
+          [
+            "10％以内",
+            1
+          ]
+        ]
       },
       "elementDetails": [
         [
@@ -651,5 +677,5 @@
     }
   },
   "live": false,
-  "aggregationCutoff": "2026-12-11T15:00:00.000Z"
+  "aggregationCutoff": "2026-12-12T15:00:00.000Z"
 }
