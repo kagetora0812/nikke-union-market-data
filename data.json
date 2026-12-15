@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "months": [
     {
       "id": "2026-11",
@@ -87,24 +87,24 @@
       "partial": true,
       "counts": [
         45,
-        48,
+        54,
         null,
         null
       ],
       "dates": [
         "11/27～12/4",
-        "12/4～12/12",
+        "12/4～12/13",
         "未集計",
         "未集計"
       ],
-      "sum": 93,
-      "saved": 92,
-      "n": 87,
-      "fresh": 85,
+      "sum": 99,
+      "saved": 98,
+      "n": 93,
+      "fresh": 91,
       "previous": 2,
-      "known": 21,
-      "avg": 608.6,
-      "median": 654,
+      "known": 22,
+      "avg": 602.4,
+      "median": 647,
       "min": 191,
       "max": 950,
       "distribution": [
@@ -118,7 +118,7 @@
         ],
         [
           "400～499",
-          2
+          3
         ],
         [
           "500～599",
@@ -141,7 +141,7 @@
           2
         ]
       ],
-      "begin": 6,
+      "begin": 8,
       "returning": 2,
       "mercenaryN": 0,
       "membership": [
@@ -159,18 +159,18 @@
         ],
         [
           "不明",
-          51
+          57
         ]
       ],
-      "conditionN": 26,
+      "conditionN": 30,
       "raidDamageN": 4,
-      "powerN": 34,
+      "powerN": 38,
       "soloN": 3,
-      "battleN": 39,
-      "classified": 52,
+      "battleN": 43,
+      "classified": 58,
       "changePercent": null,
-      "classifiedV2": 47,
-      "disbandN": 9,
+      "classifiedV2": 53,
+      "disbandN": 10,
       "timeConstraintN": 4,
       "conditionDetails": {
         "top_rank": [],
@@ -187,7 +187,7 @@
           ],
           [
             "初日クリア",
-            5
+            6
           ]
         ],
         "attack_management": [
@@ -203,13 +203,13 @@
         "attack_time": [
           [
             "自由時間希望",
-            1
+            2
           ]
         ],
         "attack_quota": [
           [
             "対応可能",
-            7
+            8
           ]
         ],
         "practice": [],
@@ -222,7 +222,11 @@
         "discord": [
           [
             "利用可能",
-            13
+            14
+          ],
+          [
+            "利用不可",
+            1
           ],
           [
             "不明",
@@ -231,12 +235,16 @@
         ],
         "vc": [
           [
+            "通話可能",
+            1
+          ],
+          [
             "聞き専",
             2
           ],
           [
             "利用不可",
-            2
+            3
           ],
           [
             "不明",
@@ -260,12 +268,16 @@
           ],
           [
             "まったり",
-            11
+            12
           ]
         ],
         "activity_periods": [
           [
             "朝",
+            1
+          ],
+          [
+            "夜",
             1
           ],
           [
@@ -307,7 +319,7 @@
           1
         ]
       ],
-      "extraN": 6,
+      "extraN": 8,
       "extraDetails": [
         [
           "ユーモア・ネタ募集",
@@ -331,7 +343,7 @@
         ],
         [
           "間接的な募集投稿",
-          3
+          5
         ]
       ],
       "peak": {
@@ -346,33 +358,33 @@
           11,
           8,
           9,
-          10,
-          22
+          11,
+          27
         ],
         "hours": [
           6,
-          2,
+          3,
           1,
           0,
           0,
-          2,
+          3,
           3,
           4,
           3,
           2,
           1,
           5,
-          7,
+          8,
           2,
           3,
           3,
           2,
+          8,
+          5,
+          8,
           8,
           4,
-          8,
-          8,
-          3,
-          10,
+          11,
           5
         ]
       }
@@ -385,13 +397,13 @@
       "partial": true,
       "counts": [
         194,
-        158,
+        164,
         64,
         101
       ],
       "dates": [],
-      "sum": 517,
-      "saved": 432,
+      "sum": 523,
+      "saved": 438,
       "peak": {
         "date": "2026-11-24",
         "count": 28,
@@ -404,39 +416,39 @@
           51,
           53,
           42,
-          55,
-          77
+          56,
+          82
         ],
         "hours": [
           21,
-          12,
+          13,
           7,
           6,
           1,
-          4,
+          5,
           6,
           10,
           10,
           12,
           20,
           16,
-          21,
+          22,
           16,
           15,
           18,
           20,
           22,
-          21,
+          22,
           38,
           38,
-          28,
-          47,
+          29,
+          48,
           23
         ]
       },
-      "n": 401,
-      "known": 38,
-      "avg": 598,
+      "n": 407,
+      "known": 39,
+      "avg": 594.8,
       "avgApprox": true,
       "median": null,
       "min": 8,
@@ -452,7 +464,7 @@
         ],
         [
           "400～499",
-          2
+          3
         ],
         [
           "500～599",
@@ -479,22 +491,22 @@
           10
         ]
       ],
-      "fresh": 394,
+      "fresh": 400,
       "previous": 7,
-      "classified": 52,
-      "classifiedV2": 47,
-      "begin": 6,
+      "classified": 58,
+      "classifiedV2": 53,
+      "begin": 8,
       "returning": 2,
-      "disbandN": 9,
+      "disbandN": 10,
       "timeConstraintN": 4,
       "mercenaryN": 0,
-      "conditionN": 26,
+      "conditionN": 30,
       "raidDamageN": 4,
-      "powerN": 34,
+      "powerN": 38,
       "soloN": 3,
       "elementN": 1,
-      "battleN": 39,
-      "extraN": 6,
+      "battleN": 43,
+      "extraN": 8,
       "membership": [
         [
           "長期",
@@ -510,7 +522,7 @@
         ],
         [
           "不明",
-          51
+          57
         ]
       ],
       "conditionDetails": {
@@ -528,7 +540,7 @@
           ],
           [
             "初日クリア",
-            5
+            6
           ]
         ],
         "attack_management": [
@@ -544,13 +556,13 @@
         "attack_time": [
           [
             "自由時間希望",
-            1
+            2
           ]
         ],
         "attack_quota": [
           [
             "対応可能",
-            7
+            8
           ]
         ],
         "practice": [],
@@ -563,7 +575,11 @@
         "discord": [
           [
             "利用可能",
-            13
+            14
+          ],
+          [
+            "利用不可",
+            1
           ],
           [
             "不明",
@@ -572,12 +588,16 @@
         ],
         "vc": [
           [
+            "通話可能",
+            1
+          ],
+          [
             "聞き専",
             2
           ],
           [
             "利用不可",
-            2
+            3
           ],
           [
             "不明",
@@ -601,12 +621,16 @@
           ],
           [
             "まったり",
-            11
+            12
           ]
         ],
         "activity_periods": [
           [
             "朝",
+            1
+          ],
+          [
+            "夜",
             1
           ],
           [
@@ -670,12 +694,12 @@
         ],
         [
           "間接的な募集投稿",
-          3
+          5
         ]
       ],
       "changePercent": null
     }
   },
   "live": false,
-  "aggregationCutoff": "2026-12-12T15:00:00.000Z"
+  "aggregationCutoff": "2026-12-13T15:00:00.000Z"
 }
